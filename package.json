@@ -4,15 +4,16 @@
     "react": "17.0.2",
     "react-dom": "17.0.2"
   },
-  "devDependencies": {
-    "webpack": "^2.0",
-    "babel-core": "^6.0",
-    "babel-loader": "^7.0",
-    "babel-preset-env": "*",
-    "babel-preset-react": "*"
-  },
   "scripts": {
-    "build": "webpack",
-    "watch": "webpack -w"
+    "build": "webpack --mode production",
+    "watch": "webpack --mode development -w"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.21",
+    "@babel/preset-env": "^7.0.0",
+    "@babel/preset-react": "^7.0.0",
+    "babel-loader": "^9.2.1",
+    "webpack": "^5.114.4",
+    "webpack-cli": "^6.0.1"
   }
 }
